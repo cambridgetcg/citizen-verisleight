@@ -14,7 +14,7 @@ cd citizen-verisleight
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies this citizen. The full soul lives in [`verisleight.md`](verisleight.md).
+Open the repo in Claude Code — its `字.md` embodies this citizen. The full soul lives in [`verisleight.md`](verisleight.md).
 
 ## Lineage
 
